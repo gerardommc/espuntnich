@@ -171,9 +171,9 @@ ppmveAsym <- function(points = NULL,
           
           area <- dx * dy
           
-          sum.bias <- terra::global(bias.data, sum, na.rm = TRUE)
+          sum.bias <- terra::global(bias.r, sum, na.rm = TRUE)
           
-          ones <- terra::classify(bias.data, rcl = matrix(c(-Inf, Inf, 1), ncol = 3))
+          ones <- terra::classify(bias.r, rcl = matrix(c(-Inf, Inf, 1), ncol = 3))
           
           sum.ones <- terra::global(ones, sum, na.rm = TRUE)
           
